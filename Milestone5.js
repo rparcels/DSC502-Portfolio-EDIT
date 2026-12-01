@@ -221,6 +221,7 @@ const Milestone5 = {
     "subtitleFontSize": 10,
     "text": "Customer Retention by Initial Allocation Bucket"
   },
-  "width": "container"
+  "width": "container",
+  "height": "container"
 }
 vegaEmbed('#MS5', Milestone5, { actions: false, resize: true });
