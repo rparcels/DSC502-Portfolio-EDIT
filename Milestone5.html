@@ -1,0 +1,264 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Milestone 4</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+		    /* Reduce vertical padding only for this page */
+		    #one.main.style1 {
+		        padding-top: 0em;
+		        padding-bottom: 1em;
+		    }
+			#one header.major:after {
+        		display: none;
+    		}
+
+			/* Make tutorial links stand out clearly */
+			.chart-card a {
+				color: #0066cc;
+				text-decoration: underline;
+				font-weight: 600;
+			}
+			.chart-card a:hover {
+				color: #004499;
+				text-decoration: none;
+			}
+		    /* Match separator line width to the 30% centered images */
+		    .chart-card hr {
+		        width: 70%;
+		        margin-top: 4.0em;
+		        margin-bottom: 1.5em;
+		        margin-left: auto;
+		        margin-right: auto;
+		    }
+
+			.chart-card ul {
+		    list-style-type: disc;
+		    text-align: left;
+		    padding-left: 1.5em;
+		    margin-bottom: 1em;
+			}
+			
+			.chart-card li {
+			    margin-bottom: 0.5em;
+			}
+
+			
+		    /* Side-by-side image row */
+		    .side-by-side-images {
+		        display: flex;
+		        flex-direction: row;
+		        justify-content: center;
+		        align-items: flex-start;
+		        gap: 0.5em;
+		        margin-top: 0.5em;
+		        width: 100%;
+		    }
+		
+		    .side-by-side-images img.image.fit,
+		    .side-by-side-images img {
+		        display: inline-block;
+		        width: 40%;
+		        max-width: 350px;
+		        margin: 0;
+		    }
+			
+		</style>
+
+		<!-- Load vega libraries -->
+		<script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+   		<script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    	<script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+	</head>
+	<body>
+	
+		<div class="milestone-intro">
+			<header class="major">
+				<h2>Milestone 4: Tutorial </h2>
+			</header>
+		</div>
+
+
+		
+		<!-- Introduction Section -->
+		<div class="chart-section chart-card">
+		
+			<img src="images/DatawrapperLogo.png" alt="Datawrapper Image" class="image fit" style="display:block; margin:0 auto; margin-bottom: 1.5em; width:30%;">
+		
+			<div class="analysis-text">
+				<p> Overview:<br>
+					Datawrapper is a web-based visualization tool that allows users to create interactive charts, maps, and tables without writing code. Because of 
+					its ease of use, it is popular among journalists, researchers, and anyone looking to quickly share data online.<br>
+					<br>
+					This tutorial will demonstrate how to create an interactive bar chart using Michigan county population data. Readers will learn how 
+					to prepare data, import it into Datawrapper, customize a visualization, and publish a finished chart that can be shared online.<br>
+					<br>
+					The Finished Chart:<br>
+					<img src="images/FinalChart.png" alt="Final Chart" class="image fit" style="display: block; margin: 0; width: 100%;">
+				</p>
+			</div>
+			<!-- Break Line -->
+			<hr />	
+		</div>
+		
+
+
+		
+		<!-- 1 Find and Prepare Data Section -->
+		<div class="chart-section chart-card">
+			<h2>Client and Questions: </h2>
+
+			<!-- Step 1: Data Source & Preparation -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					This tutorial uses Michigan county population data from the U.S. Census Bureau website:
+				</p>
+				<p style="margin-bottom: 1em;">
+					<a href="https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html" target="_blank" rel="noopener noreferrer">U.S. Census Bureau Population Data</a>
+				</p>
+				<p style="margin-bottom: 0.5em;">
+				The dataset contains county names and population estimates for counties throughout Michigan. Before importing the data into Datawrapper, the file was opened in Excel and reviewed to ensure the expected data was present and correctly formatted. Verifying the dataset beforehand helps identify issues such as missing values, incorrect column headers, or unnecessary columns that could affect the visualization. The file was then saved as an XLSX file, which is one of the file formats supported by Datawrapper.				</p>
+				<img src="images/CountyPopSpreadsheet.png" alt="Michigan County Population Spreadsheet" class="image fit" style="display: block; margin: 0; width: 100%;">
+			</div>
+
+			<!-- Break Line -->
+			<hr />
+		</div>
+
+
+		
+		
+		<!-- 3 Create a Datawrapper Account -->
+		<div class="chart-section chart-card">
+			<h2>Finished Visualization: </h2>
+
+			<!-- Step 1: Sign Up -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					Customer Retention Heatmap (Static)
+				</p>
+				<img src="images/DSC502_Heatmap.png" alt="Static Heatmap" class="image fit" style="display: block; margin: 0 auto; width: 30%;">
+			</div>
+
+			<!-- Break Line -->
+			<hr />
+		</div>
+
+
+
+		<!-- 3 Create a New Chart -->
+		<div class="chart-section chart-card">
+			<h2>Future Enhancements: </h2>
+
+			<!-- Step 1: Select Chart -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					From the Datawrapper dashboard, click the dropdown bar labeled "Create Visualization" and select Chart to begin a new project.
+				</p>
+				<img src="images/CreateChartUpdate.png" alt="Create Chart" class="image fit" style="display: block; margin: 0 auto; width: 30%;">
+			</div>
+
+			<!-- Step 2: Choose Bar Chart -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					Datawrapper offers several visualization types, including bar charts, line charts, maps, and scatterplots. For this tutorial, select Bar Chart, as it is well-suited for comparing population values across Michigan counties.
+					After selecting the visualization type, the user will be brought to the Upload Data page.
+				</p>
+				<img src="images/CreateChart2.png" alt="Create Chart 2" class="image fit" style="display: block; margin: 0; width: 100%;">
+			</div>
+
+			<!-- Break Line -->
+			<hr />
+		</div>
+
+
+
+
+		<!-- 4 Import Data -->
+		<div class="chart-section chart-card">
+			<h2>STEP 4: Import Data </h2>
+
+			<!-- Step 1: Upload -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					After creating a new bar chart, select the "XLS/CSV Upload" option and choose the file containing the desired data. This is how the Michigan county population dataset was uploaded for this example.
+				</p>
+				<img src="images/Upload.png" alt="Upload" class="image fit" style="display: block; margin: 0 auto; width: 50%;">
+			</div>
+
+			<!-- Step 2: Initial Data Review -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					The dataset will then be imported and a preview of this data will be displayed. Datawrapper does its best to interpret the data, so before continuing, please review the output and clean up the dataset accordingly. In this dataset, the headers for two columns were flagged:
+				</p>
+				<img src="images/DataReview.png" alt="Data Review" class="image fit" style="display: block; margin: 0; width: 100%;">
+			</div>
+
+			<!-- Step 3: Cleaned Data Preview -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					Use a spreadsheet or text editor suited to your file format to clean up any formatting issues. Because this dataset was saved as an .xlsx file, Microsoft Excel was used to make these edits before saving and re-importing the file into Datawrapper:
+				</p>
+				<img src="images/DataReview2.png" alt="Cleaned Data Review" class="image fit" style="display: block; margin: 0; width: 100%;">
+			</div>
+
+			<!-- Step 4: Proceed Button -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.5em;">
+					Once the data is corrected and uploaded, press "Proceed."
+				</p>
+				<img src="images/Proceed.png" alt="Proceed Button" class="image fit" style="display: block; margin: 0 auto; width: 20%; max-width: 275px;">
+			</div>
+
+			<!-- Break Line -->
+			<hr />
+		</div>
+
+
+
+
+		<!-- 5 Check and Refine Data -->
+		<div class="chart-section chart-card">
+			<h2>STEP 5: Configure the Chart</h2>
+			
+			<!-- Step 1: Select chart type -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p style="margin-bottom: 0.75em;">Next, Datawrapper will generate charts based on the imported data. On the <strong>Chart Type Tab</strong>, take a moment to verify that the selected visualization is appropriate for the dataset and that the data is being displayed correctly.
+				For Michigan county population data, a bar chart works well because it makes it easy to compare populations across counties. Take a moment to review the chart and make any adjustments needed to improve readability and presentation.
+				</p>
+				<img src="images/SelectChartType.png" alt="Cleaned Data Review" class="image fit" style="display: block; margin: 0; width: 100%;">
+			</div>
+		
+			<!-- Step 2: Select chart type -->
+			<div style="width: 100%; max-width: 1100px; margin: 0 auto 2.5em auto;">
+				<p>The <strong>Refine Tab</strong> allows users to control how data is displayed in the chart. Common options include sorting values, adjusting axes, changing labels, and selecting how categories are ordered. Review the chart carefully and make any necessary adjustments to improve readability and ensure the data is presented as intended.
+				</p>
+				<p>The <strong>Annotate Tab</strong> is used to add context to the chart. Here, users can create a title, subtitle, and source citation, as well as add notes that help explain important findings. Clear annotations help viewers understand the purpose of the visualization and provide transparency regarding the data source.
+				</p>
+				<p style="margin-bottom: 0.75em;">The <strong>Layout Tab</strong> controls the overall appearance of the chart. Options such as chart dimensions, fonts, colors, and visual styling can be adjusted to create a more polished presentation. Take time to review the layout and ensure the chart remains easy to read while maintaining a professional appearance.
+				</p>
+				
+				<!-- Side-by-Side Image Row -->
+				<div class="side-by-side-images">
+					<img src="images/Refine1.png" alt="Step 1 Image">
+					<img src="images/Annotate.png" alt="Step 2 Image">
+					<img src="images/Layout.png" alt="Step 3 Image">
+				</div>
+			</div>
+			
+
+	
+		
+		<!-- Scripts -->
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		
+	</body>
+</html>
