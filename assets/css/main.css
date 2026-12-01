@@ -86,6 +86,16 @@ input, select, textarea {
 	width: 100%;
 }
 
+/* Force #MS5 and its rendered Vega canvas/svg to expand freely */
+#MS5,
+#MS5 .vega-embed,
+#MS5 canvas,
+#MS5 svg {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 450px;
+}
+
 #one p {
     text-align: center;
 }
