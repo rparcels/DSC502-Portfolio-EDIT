@@ -1,7 +1,7 @@
 const Milestone5 = {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
   "width": "container",
-  "height": "container",
+  "height": 545,
   "autosize": {
      "type": "fit",
      "contains": "padding"
