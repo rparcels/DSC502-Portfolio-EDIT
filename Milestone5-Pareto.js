@@ -68,7 +68,7 @@ const Milestone5_Pareto = {
         "tooltip": [
           {
             "field": "Count",
-            "title": "Robots",
+            "title": "Units",
             "type": "quantitative"
           }
         ],
@@ -101,7 +101,7 @@ const Milestone5_Pareto = {
             "titlePadding": 20
           },
           "field": "Count",
-          "title": "Robots Renewed",
+          "title": "Units Renewed",
           "type": "quantitative"
         }
       },
@@ -220,7 +220,7 @@ const Milestone5_Pareto = {
     "fontSize": 30,
     "offset": 20,
     "subtitle": [
-      "Number of robots grouped by the total renewal periods reached"
+      "Number of units grouped by the total renewal periods reached"
     ],
     "subtitleFontSize": 12,
     "subtitlePadding": 10,
