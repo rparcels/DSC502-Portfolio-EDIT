@@ -1,9 +1,13 @@
 const Milestone5 = {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
-  "width": "container",
-  "height": "container",
+  "height" : "container",
+  "width" : "container",
   "config": {
-    "padding": 30
+    "padding": 30,
+    "view": {
+      "continuousHeight": 300,
+      "continuousWidth": 300
+    }
   },
   "data": {
     "name": "data-2fc259f6bc047584318a7fa0f737ed05"
@@ -202,7 +206,7 @@ const Milestone5 = {
         "51-99",
         "100+"
       ],
-      "title": "Cohort",
+      "title": "Customer Cohort Size",
       "type": "ordinal"
     }
   },
@@ -219,7 +223,6 @@ const Milestone5 = {
     "subtitleFontSize": 10,
     "text": "Customer Retention by Initial Allocation Bucket"
   },
-  "width": "container",
-  "height": "container"
+  "width": 650
 }
 vegaEmbed('#MS5', Milestone5, { actions: false, resize: true });
