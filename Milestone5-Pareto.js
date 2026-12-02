@@ -226,6 +226,6 @@ const Milestone5_Pareto = {
     "subtitlePadding": 10,
     "text": "Renewal Periods Reached"
   },
-  "width": 1000
+  "width": "container"
 }
 vegaEmbed('#MS5_Pareto', Milestone5_Pareto, { actions: false, resize: true });
